@@ -28,3 +28,28 @@ Para rodar qualquer notebook deste repositório:
 1. Clique no arquivo `.ipynb` desejado na lista acima.
 2. No topo da página do arquivo no GitHub, clique no botão **"Open in Colab"**.
 3. O notebook será aberto diretamente no Google Colab pronto para execução das células.
+
+-----
+
+# 📊 R Language in Google Colab
+
+This repository brings together scripts, notebooks, and practical challenges developed in the *R* programming language using the *Google Colab* environment. The goal is to consolidate learning focused on data analysis, visualization, and statistical modeling.
+
+---
+
+## 📁 Repository Content
+* **Guia_da_linguagem_R.ipynb:** Fundamental concepts of R (variables, data structures, vectors, data frames, and basic syntax).
+* **R_Desafios_na_linguagem.ipynb:** Practical exercises and structured problem-solving in R.
+* **R_Regressão_Linear_Desafio.ipynb:** Practical application of statistical modeling using Simple/Multiple Linear Regression.
+* **R_Visualização&Dashboard.ipynb:** Chart creation, dashboards, and visual data analysis in R.
+
+## 🛠️ Technologies & Tools
+* **Language:** R
+* **Development Environment:** Google Colab / Jupyter Notebooks
+* **Key Packages Used:** `ggplot2`, `dplyr`, `tidyverse`
+
+## 🚀 How to Run
+To run any notebook from this repository:
+1. Click on the desired `.ipynb` file from the list above.
+2. At the top of the file view page on GitHub, click the **"Open in Colab"** button.
+3. The notebook will open directly in Google Colab, ready to execute code cells.
